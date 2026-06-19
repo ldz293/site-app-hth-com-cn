@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ldz293.github.io/site-app-hth-com-cn/sitemap.xml
