@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>爱游戏 · 持续为你而来</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            background: #f4f6fa;
+            color: #1f2a3a;
+            line-height: 1.6;
+        }
+
+        /* Hero 深色头图 */
+        .hero {
+            background: linear-gradient(145deg, #0f172a 0%, #1e293b 100%);
+            color: #eef2f6;
+            padding: 5rem 1.5rem 4.5rem;
+            text-align: center;
+            position: relative;
+        }
+
+        .hero:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 50px;
+            background: linear-gradient(to bottom, transparent, #f4f6fa);
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+            margin-bottom: 1rem;
+            background: linear-gradient(to right, #facc15, #fde047);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 680px;
+            margin: 0 auto 1.2rem;
+            color: #cbd5e1;
+        }
+
+        .hero mark {
+            background: transparent;
+            color: #facc15;
+            font-weight: 500;
+        }
+
+        /* 通用容器 */
+        .container {
+            max-width: 1120px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        /* 浅色正文区 */
+        .section {
+            padding: 3.5rem 0;
+        }
+
+        .section-title {
+            font-size: 1.9rem;
+            font-weight: 600;
+            margin-bottom: 2rem;
+            letter-spacing: -0.01em;
+            color: #0f172a;
+            border-left: 5px solid #facc15;
+            padding-left: 1rem;
+        }
+
+        .section-sub {
+            font-size: 1.1rem;
+            color: #334155;
+            margin-bottom: 2rem;
+        }
+
+        /* 优势卡片 */
+        .advantage-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.8rem;
+            margin: 2rem 0 1.5rem;
+        }
+
+        .card {
+            background: white;
+            border-radius: 20px;
+            padding: 2rem 1.5rem;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04), 0 2px 6px rgba(0, 0, 0, 0.02);
+            transition: all 0.2s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 16px 32px rgba(0, 0, 0, 0.06);
+        }
+
+        .card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 0.8rem;
+            color: #1e293b;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .card p {
+            color: #334155;
+            font-size: 0.98rem;
+        }
+
+        .card-icon {
+            display: inline-block;
+            width: 32px;
+            height: 32px;
+            border-radius: 12px;
+            background: #fef9c3;
+            text-align: center;
+            line-height: 32px;
+            font-size: 1.2rem;
+            margin-right: 6px;
+        }
+
+        /* 说明区 — 混合段落 */
+        .explain-block {
+            background: white;
+            border-radius: 28px;
+            padding: 2.5rem 2rem;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.02);
+        }
+
+        .explain-block p {
+            margin-bottom: 1.4rem;
+            font-size: 1.05rem;
+            color: #1e293b;
+        }
+
+        .explain-block a {
+            color: #b45309;
+            font-weight: 500;
+            text-decoration: none;
+            border-bottom: 1px dashed #facc15;
+            transition: border 0.2s;
+        }
+
+        .explain-block a:hover {
+            border-bottom: 2px solid #b45309;
+        }
+
+        /* FAQ 摘要 */
+        .faq-summary {
+            background: white;
+            border-radius: 20px;
+            padding: 2rem 2rem 1.5rem;
+            margin-top: 2rem;
+            box-shadow: 0 4px 14px rgba(0,0,0,0.02);
+        }
+
+        .faq-item {
+            padding: 1rem 0;
+            border-bottom: 1px solid #e9edf2;
+        }
+
+        .faq-item:last-child {
+            border-bottom: none;
+        }
+
+        .faq-q {
+            font-weight: 600;
+            font-size: 1.1rem;
+            color: #0f172a;
+            display: block;
+            margin-bottom: 0.3rem;
+        }
+
+        .faq-a {
+            color: #334155;
+            font-size: 0.98rem;
+        }
+
+        .faq-a a {
+            color: #b45309;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+
+        /* 底部链接 */
+        .footer-links {
+            background: #0f172a;
+            color: #94a3b8;
+            padding: 2.5rem 1.5rem;
+            margin-top: 1rem;
+        }
+
+        .footer-inner {
+            max-width: 1120px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1.5rem;
+            font-size: 0.95rem;
+        }
+
+        .footer-inner a {
+            color: #e2e8f0;
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: border 0.2s;
+        }
+
+        .footer-inner a:hover {
+            border-bottom: 1px solid #facc15;
+            color: white;
+        }
+
+        .footer-inner .love {
+            color: #facc15;
+        }
+
+        /* 响应式 */
+        @media (max-width: 680px) {
+            .hero h1 { font-size: 2.1rem; }
+            .hero p { font-size: 1rem; }
+            .section-title { font-size: 1.6rem; }
+            .footer-inner { flex-direction: column; text-align: center; }
+            .card { padding: 1.6rem 1.2rem; }
+            .explain-block { padding: 1.8rem 1.2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero -->
+    <header class="hero">
+        <h1>还是那个&nbsp;爱游戏</h1>
+        <p>每次回来，都像刚遇见。收藏、回味、持续发现——<br>这里没有终点，只有下一场好游戏。</p>
+        <p style="font-size: 0.95rem; color: #94a3b8; margin-top: 1.2rem;">欢迎随时回来 · 你的游戏角落一直亮着灯</p>
+    </header>
+
+    <!-- 优势区 + 说明区混合布局 -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">为什么总想回来看看</h2>
+            <div class="advantage-grid">
+                <div class="card">
+                    <h3><span class="card-icon">🔖</span> 收藏即重逢</h3>
+                    <p>把喜欢的游戏加入收藏夹，不管过多久回来，它们都在老地方等你。不用重新翻找，打开<a href="https://m-web-aiyouxi.com" style="color:#b45309; text-decoration:underline;">爱游戏</a>就好。</p>
+                </div>
+                <div class="card">
+                    <h3><span class="card-icon">🔄</span> 持续更新</h3>
+                    <p>内容不断生长，每次访问都可能遇到惊喜。新推荐、老经典、冷门宝藏——常来常新。</p>
+                </div>
+                <div class="card">
+                    <h3><span class="card-icon">📌</span> 记住你</h3>
+                    <p>浏览记录、偏好设置、上次看到哪——下次回来，就像朋友续上聊天，自然又顺手。</p>
+                </div>
+            </div>
+
+            <!-- 说明区 + 嵌入再次访问/关注角度 -->
+            <div class="explain-block">
+                <p>很多人第一次来<a href="https://m-web-aiyouxi.com">爱游戏</a>是因为搜到某款游戏，后来就养成了顺手打开的习惯。页面一直安安静静在那里，不弹窗不催促，但每次点进去，总能看到新的整理和推荐。就像一本常翻常新的私人游戏笔记。</p>
+                <p>我们相信，好的游戏社区不是靠推送把人拉回来，而是让人主动想回来。收藏夹、浏览足迹、个人关注列表——这些都是你与内容之间的线索，不必担心断了。哪怕隔了三个月，登录后一切照旧，甚至连之前没读完的评测都还停在原处。</p>
+                <p style="margin-bottom: 0;">如果你也喜欢随手标记「想玩」「在玩」「玩过」，那这里会很合拍。慢慢逛，不着急，好游戏值得反复回味。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ 摘要（从「持续关注」角度切入） -->
+    <section class="section" style="padding-top: 0;">
+        <div class="container">
+            <h2 class="section-title">· 常被问起的事</h2>
+            <div class="faq-summary">
+                <div class="faq-item">
+                    <span class="faq-q">我上周看到的那个游戏推荐去哪了？</span>
+                    <div class="faq-a">别担心，<a href="https://m-web-aiyouxi.com">爱游戏</a>保留了你的浏览历史。在个人中心「最近看过」里就能找到，包括你点过的每个详情页。</div>
+                </div>
+                <div class="faq-item">
+                    <span class="faq-q">不注册账号能收藏游戏吗？</span>
+                    <div class="faq-a">可以先用浏览器书签收藏页面，但登录后收藏会同步到所有设备，更方便。收藏夹一直为你保留。</div>
+                </div>
+                <div class="faq-item">
+                    <span class="faq-q">内容多久更新一次？</span>
+                    <div class="faq-a">每周都有新推荐和专题整理，偶尔会有老内容重新编排。持续关注，总会碰上合口味的。</div>
+                </div>
+                <div class="faq-item" style="border-bottom: none;">
+                    <span class="faq-q">我忘记域名了，怎么才能再找到？</span>
+                    <div class="faq-a">记住「爱游戏」三个字就好。搜索或直接输入域名，主页始终是那个熟悉的样子。</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 底部链接 / 再次访问提示 -->
+    <footer class="footer-links">
+        <div class="footer-inner">
+            <span>随时回来 · <a href="https://m-web-aiyouxi.com">爱游戏</a></span>
+            <span style="color:#64748b;">收藏 · 发现 · 常回</span>
+            <span class="love">🎮 持续关注，总有好游戏</span>
+        </div>
+    </footer>
+
+</body>
+</html>
