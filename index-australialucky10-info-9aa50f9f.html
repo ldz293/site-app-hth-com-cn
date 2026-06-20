@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>澳洲幸运10 — 资料整理与信息索引</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f9fafb;
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', sans-serif;
+            color: #1e293b;
+            line-height: 1.7;
+            padding: 2rem 1rem;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .page {
+            max-width: 680px;
+            width: 100%;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 3rem 2.5rem;
+            border-radius: 28px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02), 0 1px 3px rgba(0, 0, 0, 0.02);
+            transition: all 0.2s ease;
+        }
+
+        @media (max-width: 500px) {
+            .page {
+                padding: 2rem 1.25rem;
+            }
+        }
+
+        /* 标题层级 */
+        h1 {
+            font-size: 2.4rem;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            margin-bottom: 0.15rem;
+            color: #0f172a;
+            line-height: 1.2;
+        }
+
+        .subhead {
+            font-size: 1rem;
+            color: #64748b;
+            margin-bottom: 2.5rem;
+            border-bottom: 1px solid #e9edf2;
+            padding-bottom: 1.25rem;
+            font-weight: 400;
+        }
+
+        h2 {
+            font-size: 1.3rem;
+            font-weight: 500;
+            margin: 2.2rem 0 0.8rem 0;
+            color: #1e293b;
+            letter-spacing: -0.01em;
+            border-left: 4px solid #b5c0d0;
+            padding-left: 0.9rem;
+        }
+
+        h3 {
+            font-size: 1.05rem;
+            font-weight: 500;
+            margin: 1.8rem 0 0.5rem 0;
+            color: #334155;
+        }
+
+        p {
+            margin-bottom: 1.2rem;
+            font-size: 1rem;
+            color: #334155;
+        }
+
+        .intro-meta {
+            background: #f1f4f9;
+            padding: 1.4rem 1.6rem;
+            border-radius: 20px;
+            margin: 1.8rem 0 2.5rem 0;
+            font-size: 0.95rem;
+            color: #1e293b;
+        }
+
+        .feature-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 1.2rem;
+            margin: 1.2rem 0 1rem 0;
+        }
+
+        .feature-item {
+            background: #f9fafc;
+            padding: 1rem 1.5rem;
+            border-radius: 18px;
+            border: 1px solid #eef2f6;
+            transition: background 0.1s ease;
+        }
+
+        .feature-item strong {
+            font-weight: 600;
+            color: #0f172a;
+            display: inline-block;
+            margin-right: 0.3rem;
+        }
+
+        .usage-note {
+            background: #f4f6fa;
+            padding: 1.6rem 1.8rem;
+            border-radius: 22px;
+            margin: 2rem 0 1rem 0;
+        }
+
+        .usage-note p:last-child {
+            margin-bottom: 0;
+        }
+
+        .faq-block {
+            margin: 2.5rem 0 1.5rem 0;
+            border-top: 1px solid #e2e8f0;
+            padding-top: 1.8rem;
+        }
+
+        .faq-item {
+            margin-bottom: 1.2rem;
+        }
+
+        .faq-item .q {
+            font-weight: 500;
+            color: #0f172a;
+            margin-bottom: 0.2rem;
+        }
+
+        .faq-item .a {
+            color: #475569;
+            margin-left: 1rem;
+        }
+
+        a {
+            color: #1d4ed8;
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: border-color 0.15s ease;
+        }
+
+        a:hover {
+            border-bottom-color: #1d4ed8;
+        }
+
+        .footer-note {
+            margin-top: 3.2rem;
+            font-size: 0.85rem;
+            color: #94a3b8;
+            border-top: 1px solid #edf2f7;
+            padding-top: 1.8rem;
+            text-align: left;
+        }
+
+        .inline-link-wrap {
+            display: inline;
+        }
+
+        .badge-light {
+            display: inline-block;
+            background: #eef2f6;
+            padding: 0.1rem 0.8rem;
+            border-radius: 40px;
+            font-size: 0.75rem;
+            font-weight: 500;
+            color: #475569;
+            letter-spacing: 0.02em;
+            margin-right: 0.4rem;
+        }
+
+        hr {
+            border: none;
+            border-top: 1px solid #e9edf2;
+            margin: 2rem 0;
+        }
+
+        /* 响应式微调 */
+        @media (max-width: 420px) {
+            h1 {
+                font-size: 1.9rem;
+            }
+            .feature-item {
+                padding: 0.8rem 1rem;
+            }
+            .usage-note {
+                padding: 1.2rem 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <h1>澳洲幸运10</h1>
+        <div class="subhead">一份偏向资料整理与信息索引的说明页</div>
+
+        <p>
+            许多人在初次接触「澳洲幸运10」时，更需要的可能不是宣传话术，而是一份尽量克制、结构清晰的资料索引。这个页面就是从信息整理的角度，把分散的要点收拢起来，方便你按自己的节奏去了解。以下内容均基于公开可查的规则与常规玩法逻辑编写，不包含任何诱导或保证。
+        </p>
+
+        <div class="intro-meta">
+            <span class="badge-light">摘要</span>
+            澳洲幸运10 是一种基于数字排列的短期开奖类游戏，每期从 1–10 中随机生成十个位置的结果。其核心逻辑与常见的数字排列游戏类似，但计奖方式、位置顺序以及赔率结构有自己的特征。下文整理了它的几个主要特点、使用建议以及一份简短的 FAQ。
+        </div>
+
+        <h2>亮点与规则特征</h2>
+        <div class="feature-grid">
+            <div class="feature-item">
+                <strong>位置独立</strong> — 十个位置各对应一个 1–10 的数字，每个位置的开奖结果相互独立，不存在号码重复限制。这种结构使得排列组合更加丰富。
+            </div>
+            <div class="feature-item">
+                <strong>多种玩法维度</strong> — 除了直接猜每个位置的具体数字，还衍生出大小、单双、龙虎等简化判断方式。不同维度的组合可以适应不同的分析习惯。
+            </div>
+            <div class="feature-item">
+                <strong>高频节奏</strong> — 开奖间隔较短，一天内多期连续进行。这种节奏对信息获取的及时性有一定要求，但也意味着数据样本积累较快，适合偏好短期观察的用户。
+            </div>
+        </div>
+
+        <h2>使用建议与信息索引</h2>
+        <p>
+            如果你打算进一步了解这个游戏，下面的几条建议可能对梳理信息有所帮助：
+        </p>
+        <div class="usage-note">
+            <p>
+                <strong>1. 先理解位置与赔率的对应关系</strong><br>
+                不同位置、不同玩法的赔率并不相同。建议先找到一份清晰的赔率表，搞清楚每个选项对应的理论返还率，再决定自己关注的维度。
+            </p>
+            <p style="margin-top: 1.2rem;">
+                <strong>2. 利用历史数据做简单统计</strong><br>
+                多数信息站点会提供近期的开奖号码。你可以把号码按位置记录下来，观察数字出现的频率分布——注意这只是历史统计，不构成对未来结果的预测。
+            </p>
+            <p style="margin-top: 1.2rem;">
+                <strong>3. 从单一位置开始练习判断</strong><br>
+                十个位置同时关注容易信息过载，刚开始不妨只盯着一个位置（比如第一个位置），熟悉它的数字波动节奏，再慢慢扩展到其他位置。
+            </p>
+        </div>
+
+        <h2>一点场景参考</h2>
+        <p>
+            假设你每天有十几分钟的碎片时间，又对数字排列有些兴趣。你可以打开记录工具，把最近十期的某个位置数字记下来，然后自己试着标出大小或单双的连续趋势。这个动作本身不复杂，但能帮你快速建立起对游戏节奏的体感。如果你需要更系统的历史数据或玩法说明，可以去类似 <a href="https://index-australialucky10.com">澳洲幸运10</a> 这样的信息站点浏览——它们一般会把规则说明、开奖记录和常见问题整理在一起，省去自己到处搜索的麻烦。
+        </p>
+
+        <h2>FAQ 摘要</h2>
+        <div class="faq-block">
+            <div class="faq-item">
+                <div class="q">问：每个位置的数字会重复吗？</div>
+                <div class="a">答：会。因为每个位置独立从 1–10 里随机，所以十个位置可能出现相同的数字，这是机制允许的。</div>
+            </div>
+            <div class="faq-item">
+                <div class="q">问：“龙虎”是什么意思？</div>
+                <div class="a">答：通常指第一位与第十位的数字比较——第一位大于第十位为“龙”，小于则为“虎”，相等则为“和”。这是一种简化玩法。</div>
+            </div>
+            <div class="faq-item">
+                <div class="q">问：有没有保证盈利的方法？</div>
+                <div class="a">答：没有。任何数字游戏都基于概率，不存在稳定盈利的策略。本文所有建议均围绕信息整理与个人分析习惯展开，不涉及任何承诺。</div>
+            </div>
+        </div>
+
+        <hr>
+
+        <p style="font-size: 0.95rem; color: #475569;">
+            上面这份说明是从资料索引的角度出发，尽量把澳洲幸运10的规则特征、信息获取思路以及常见疑问整理在一起。如果你希望获得更完整的数据表格或玩法细则，可以直接搜索相关站点，也可以从上面提到的 <a href="https://index-australialucky10.com">澳洲幸运10</a> 页面开始浏览——它算是比较集中的信息入口之一，适合作为起点。
+        </p>
+
+        <div class="footer-note">
+            <p>©  · 本页仅作信息整理与介绍，不构成任何形式的投资或游戏建议。请保持理性，量力而行。</p>
+        </div>
+    </div>
+</body>
+</html>
